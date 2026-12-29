@@ -112,3 +112,5 @@ See `docs/DATASET_GUIDE.md` for the formula assumptions and a roadmap for replac
 
 ## Responsible use
 TripWise AI is an educational cost-estimation prototype. It does not access live travel providers, make bookings or guarantee prices. Use current provider quotes for actual travel decisions.
+
+
