@@ -1,0 +1,1 @@
+Bundled `tripwise_demo_dataset.csv` is synthetic educational data generated from illustrative cost formulas. It is not current market pricing. See `docs/DATASET_GUIDE.md` before making claims about model performance.

@@ -1,0 +1,15 @@
+flowchart TD
+ A["Trip preferences<br/>Origin · Destination · Days · Travellers · Season · Travel style"] --> B["Input validation"]
+ B --> C["Feature preprocessing<br/>OneHotEncoder + StandardScaler"]
+ C --> D["ANN shared layers<br/>Dense 128 → 64 → 32 · ReLU"]
+ D --> E["4-neuron linear regression output"]
+ E --> F1["Transport cost"]
+ E --> F2["Accommodation cost"]
+ E --> F3["Food cost"]
+ E --> F4["Activity cost"]
+ F1 --> G["Sum expense components"]
+ F2 --> G
+ F3 --> G
+ F4 --> G
+ G --> H["Streamlit dashboard"]
+ H --> I["Budget summary · Charts · CSV download"]

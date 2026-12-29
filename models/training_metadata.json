@@ -1,0 +1,19 @@
+{
+  "dataset_rows": 5000,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "epochs_completed": 37,
+  "metrics": {
+    "total_cost_mae_inr": 49562.0703125,
+    "total_cost_rmse_inr": 73279.38515025901,
+    "total_cost_r2": 0.7298087477684021,
+    "component_mae_inr": {
+      "transport_cost_inr": 9973.40625,
+      "hotel_cost_inr": 23605.6328125,
+      "food_cost_inr": 9721.595703125,
+      "activities_cost_inr": 11237.2421875
+    }
+  },
+  "data_mode": "Synthetic illustrative demo dataset",
+  "disclaimer": "Metrics describe only the synthetic dataset and are not real market-price accuracy."
+}

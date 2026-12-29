@@ -1,0 +1,10 @@
+{
+  "name": "TripWise AI",
+  "version": "1.0.0",
+  "category": "Deep Learning / Artificial Neural Network",
+  "domain": "Travel Technology",
+  "frontend": "Streamlit",
+  "model": "TensorFlow/Keras multi-output ANN regression",
+  "dataset": "5,000 synthetic illustrative records",
+  "disclaimer": "Demo estimates are not live fares or real provider prices."
+}
